@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ZEUS | Компьютерный клуб Костанай</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+        }
+
+        body {
+            background-color: #0d0d0d;
+            color: #ffffff;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            padding: 20px;
+        }
+
+        .phone-card {
+            background: #161616;
+            width: 100%;
+            max-width: 400px;
+            border-radius: 24px;
+            padding: 30px 24px;
+            border: 1px solid #262626;
+            text-align: center;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+        }
+
+        .logo-placeholder {
+            width: 80px;
+            height: 80px;
+            background: #e6b012;
+            color: #0d0d0d;
+            font-size: 32px;
+            font-weight: bold;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            border-radius: 50%;
+            margin: 0 auto 16px auto;
+            box-shadow: 0 0 20px rgba(230, 176, 18, 0.3);
+        }
+
+        h1 {
+            font-size: 24px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            margin-bottom: 4px;
+        }
+
+        .tagline {
+            color: #8c8c8c;
+            font-size: 14px;
+            margin-bottom: 24px;
+        }
+
+        .info-badge {
+            background: #222;
+            padding: 8px 12px;
+            border-radius: 12px;
+            font-size: 13px;
+            color: #e6b012;
+            display: inline-block;
+            margin-bottom: 24px;
+            border: 1px solid #333;
+        }
+
+        .links-container {
+            display: flex;
+            flex-direction: column;
+            gap: 14px;
+        }
+
+        .btn {
+            display: block;
+            background: #222222;
+            color: #ffffff;
+            text-decoration: none;
+            padding: 16px;
+            border-radius: 14px;
+            font-size: 15px;
+            font-weight: 600;
+            transition: all 0.2s ease;
+            border: 1px solid #2d2d2d;
+        }
+
+        .btn:active {
+            transform: scale(0.98);
+            background: #2a2a2a;
+        }
+
+        .btn-main {
+            background: #e6b012;
+            color: #0d0d0d;
+            border: none;
+            box-shadow: 0 4px 15px rgba(230, 176, 18, 0.2);
+        }
+
+        .btn-main:active {
+            background: #cca010;
+        }
+
+        .footer-text {
+            margin-top: 30px;
+            font-size: 11px;
+            color: #404040;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="phone-card">
+        <!-- Вместо буквы Z потом можно вставить их реальный логотип -->
+        <div class="logo-placeholder">Z</div>
+        
+        <h1>Zeus Cyberclub</h1>
+        <p class="tagline">ул. Баймагамбетова 30В, Костанай</p>
+        
+        <div class="info-badge">⚡ 25 мощных ПК | VIP | SOLO | DUO</div>
+
+        <div class="links-container">
+            <!-- Кнопки-заглушки, которые показывают удобство структуры -->
+            <a href="#" class="btn btn-main" onclick="alert('Здесь будет переход сразу на диалог бронирования в WhatsApp'); return false;">
+                Забронировать ПК (WhatsApp)
+            </a>
+            
+            <a href="#" class="btn" onclick="alert('Здесь открывается удобный прайс-лист всех зон'); return false;">
+                Цены и Акции клубы
+            </a>
+            
+            <a href="#" class="btn" onclick="alert('Здесь открываются характеристики процессоров и видеокарт клуба'); return false;">
+                Характеристики железа
+            </a>
+
+            <a href="#" class="btn" onclick="alert('Ссылка на карту или маршрут в 2ГИС/Google картах'); return false;">
+                Как к нам добраться
+            </a>
+        </div>
+
+        <p class="footer-text">Концепт сайта-визитки создан для демонстрации удобства</p>
+    </div>
+
+</body>
+</html>
